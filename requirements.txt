@@ -1,4 +1,4 @@
 # requirements.txt
-packaging==26.3
+packaging==26.4
 urllib3==2.8.0
 PySocks==1.7.1
